@@ -1,7 +1,5 @@
 {
   "user" : "konrad",
-  "host" : "phoebus-srv1",
-  "description" : "Ctrl-arcApl3:etl-Heap:UsedPerc",
-  "latching" : false,
-  "annunciating" : false
+  "host" : "nuc-11",
+  "delete" : "Deleting"
 }
