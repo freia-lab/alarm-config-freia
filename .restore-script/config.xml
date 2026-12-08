@@ -10,6 +10,12 @@
       <details>sevrpv:Ctrl-Alarm:Comp</details>
       <delay>0</delay>
     </automated_action>
+    <pv name="Ctrl-nuc07:Cpu:Idle">
+      <description>Ctrl-nuc07:Cpu:Idle</description>
+      <enabled>true</enabled>
+      <latching>true</latching>
+      <annunciating>true</annunciating>
+    </pv>
     <component name="IOCs">
       <automated_action>
         <title>Send email</title>
