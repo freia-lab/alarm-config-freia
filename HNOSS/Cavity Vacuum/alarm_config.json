@@ -13,5 +13,9 @@
     "title" : "SMS to IP",
     "details" : "mailto:+46769223174@pixie.se",
     "delay" : 0
+  }, {
+    "title" : "SMS to TS",
+    "details" : "mailto:0707803988@pixie.se",
+    "delay" : 0
   } ]
 }
