@@ -259,8 +259,8 @@
         <pv name="Ctrl-nuc07:Cpu:Idle">
           <description>Ctrl-nuc07:Cpu:Idle</description>
           <enabled>true</enabled>
-          <latching>true</latching>
-          <annunciating>true</annunciating>
+          <latching>false</latching>
+          <annunciating>false</annunciating>
         </pv>
         <pv name="Ctrl-nuc07:Memory:AvailSwap">
           <description>Ctrl-nuc07:Memory:AvailSwap</description>
