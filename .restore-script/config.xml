@@ -478,68 +478,6 @@ Consult the opi for the cable path.</details>
           <annunciating>false</annunciating>
         </pv>
       </component>
-      <component name="Archive server (main)">
-        <pv name="Ctrl-arcApl3:Cpu:Idle">
-          <description>Ctrl-arcApl3:Cpu:Idle</description>
-          <enabled>true</enabled>
-          <latching>false</latching>
-          <annunciating>false</annunciating>
-        </pv>
-        <pv name="Ctrl-arcApl3:Memory:AvailSwap">
-          <description>Ctrl-arcApl3:Memory:AvailSwap</description>
-          <enabled>true</enabled>
-          <latching>false</latching>
-          <annunciating>false</annunciating>
-        </pv>
-        <pv name="Ctrl-arcApl3:aa-metrics:disconnectedPV">
-          <description>Ctrl-arcApl3:aa-metrics:disconnectedPV</description>
-          <enabled>true</enabled>
-          <latching>false</latching>
-          <annunciating>false</annunciating>
-        </pv>
-        <pv name="Ctrl-arcApl3:disk-boot:dskPercent">
-          <description>Ctrl-arcApl3:disk-boot:dskPercent</description>
-          <enabled>true</enabled>
-          <latching>false</latching>
-          <annunciating>false</annunciating>
-        </pv>
-        <pv name="Ctrl-arcApl3:disk-data:dskPercent">
-          <description>Ctrl-arcApl3:disk-data:dskPercent</description>
-          <enabled>true</enabled>
-          <latching>false</latching>
-          <annunciating>false</annunciating>
-        </pv>
-        <pv name="Ctrl-arcApl3:disk-root:dskPercent">
-          <description>Ctrl-arcApl3:disk-root:dskPercent</description>
-          <enabled>true</enabled>
-          <latching>false</latching>
-          <annunciating>false</annunciating>
-        </pv>
-        <pv name="Ctrl-arcApl3:engine-Heap:UsedPerc">
-          <description>Ctrl-arcApl3:engine-Heap:UsedPerc</description>
-          <enabled>true</enabled>
-          <latching>false</latching>
-          <annunciating>false</annunciating>
-        </pv>
-        <pv name="Ctrl-arcApl3:etl-Heap:UsedPerc">
-          <description>Ctrl-arcApl3:etl-Heap:UsedPerc</description>
-          <enabled>true</enabled>
-          <latching>false</latching>
-          <annunciating>false</annunciating>
-        </pv>
-        <pv name="Ctrl-arcApl3:mgmt-Heap:UsedPerc">
-          <description>Ctrl-arcApl3:mgmt-Heap:UsedPerc</description>
-          <enabled>true</enabled>
-          <latching>false</latching>
-          <annunciating>false</annunciating>
-        </pv>
-        <pv name="Ctrl-arcApl3:retrieval-Heap:UsedPerc">
-          <description>Ctrl-arcApl3:retrieval-Heap:UsedPerc</description>
-          <enabled>true</enabled>
-          <latching>false</latching>
-          <annunciating>false</annunciating>
-        </pv>
-      </component>
       <component name="Archive server (new, VM)">
       </component>
       <component name="Archive server (old)">
