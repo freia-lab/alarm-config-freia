@@ -1,5 +1,8 @@
 {
   "user" : "konrad",
   "host" : "nuc-11",
-  "description" : "Ctrl-nuc07:Cpu:Idle"
+  "description" : "Ctrl-nuc07:Cpu:Idle",
+  "enabled" : false,
+  "latching" : false,
+  "annunciating" : false
 }
