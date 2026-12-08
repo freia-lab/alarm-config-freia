@@ -1,6 +1,6 @@
 {
-  "user" : "dev",
-  "host" : "nuc-04.freia.local",
+  "user" : "konrad",
+  "host" : "phoebus-srv1",
   "displays" : [ {
     "title" : "Open opi...",
     "details" : "/opt/epics/opi/bob/superv/control-system-supervisor.bob"

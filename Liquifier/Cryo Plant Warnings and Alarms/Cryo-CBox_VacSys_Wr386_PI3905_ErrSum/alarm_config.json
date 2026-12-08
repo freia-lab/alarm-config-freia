@@ -1,6 +1,6 @@
 {
   "user" : "konrad",
-  "host" : "phoebus-srv",
+  "host" : "phoebus-srv1",
   "description" : "Cryo-CBox:VacSys:Wr386_PI3905_ErrSum",
   "latching" : false,
   "annunciating" : false

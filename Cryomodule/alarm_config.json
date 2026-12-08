@@ -1,6 +1,6 @@
 {
   "user" : "konrad",
-  "host" : "nuc-04.freia.local",
+  "host" : "phoebus-srv1",
   "guidance" : [ {
     "title" : "He Level Valbox",
     "details" : "He Level Valbox"

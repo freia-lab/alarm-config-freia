@@ -1,6 +1,6 @@
 {
   "user" : "konrad",
-  "host" : "phoebus-srv",
+  "host" : "phoebus-srv1",
   "description" : "Cryo-CBox:Tu2:Tr079_Cb_SdBearingGasTu2",
   "latching" : false,
   "annunciating" : false

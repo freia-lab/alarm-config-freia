@@ -1,6 +1,6 @@
 {
   "user" : "konrad",
-  "host" : "nuc-04.freia.local",
+  "host" : "phoebus-srv1",
   "displays" : [ {
     "title" : "Open opi...",
     "details" : "/opt/epics/opi/bob/hprf/rf-power-top.bob"

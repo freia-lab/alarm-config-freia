@@ -1,6 +1,6 @@
 {
-  "user" : "theo",
-  "host" : "oldpc-02",
+  "user" : "konrad",
+  "host" : "phoebus-srv1",
   "displays" : [ {
     "title" : "Open opi...",
     "details" : "/opt/epics/opi/bob/laser/laser-lab.bob"

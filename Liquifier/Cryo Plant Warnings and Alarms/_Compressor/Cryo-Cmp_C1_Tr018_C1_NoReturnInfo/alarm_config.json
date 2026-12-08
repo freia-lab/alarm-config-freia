@@ -1,6 +1,6 @@
 {
   "user" : "konrad",
-  "host" : "phoebus-srv",
+  "host" : "phoebus-srv1",
   "description" : "Cryo-Cmp:C1:Tr018_C1_NoReturnInfo",
   "latching" : false,
   "annunciating" : false

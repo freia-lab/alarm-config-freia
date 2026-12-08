@@ -1,6 +1,6 @@
 {
   "user" : "konrad",
-  "host" : "nuc-11",
+  "host" : "phoebus-srv1",
   "description" : "Cryo-Rec:LP:C4:sAlarm",
   "latching" : false,
   "delay" : 60,

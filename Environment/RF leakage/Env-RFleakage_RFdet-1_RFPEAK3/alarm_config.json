@@ -1,6 +1,6 @@
 {
-  "user" : "alarm",
-  "host" : "phoebus-srv",
+  "user" : "konrad",
+  "host" : "phoebus-srv1",
   "description" : "Env-RFleakage:RFdet-1:RFPEAK3",
   "enabled" : false
 }

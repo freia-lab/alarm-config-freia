@@ -1,6 +1,6 @@
 {
-  "user" : "alarm",
-  "host" : "phoebus-srv",
+  "user" : "konrad",
+  "host" : "phoebus-srv1",
   "description" : "CstatH-Vac:FV000:sOn",
   "enabled" : false
 }

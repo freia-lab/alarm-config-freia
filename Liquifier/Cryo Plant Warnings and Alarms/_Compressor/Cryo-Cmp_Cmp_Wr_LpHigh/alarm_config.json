@@ -1,6 +1,6 @@
 {
   "user" : "konrad",
-  "host" : "phoebus-srv",
+  "host" : "phoebus-srv1",
   "description" : "Cryo-Cmp:Cmp:Wr_LpHigh",
   "latching" : false,
   "annunciating" : false

@@ -1126,6 +1126,8 @@ Update the time for the next reminder - press  "Register service" button in serv
       <details>sevrpv:Ctrl-Alarm:Env</details>
       <delay>0</delay>
     </automated_action>
+    <component name="BMC gases">
+    </component>
     <component name="Gersemi">
       <automated_action>
         <title>Alarm Severity PV</title>
@@ -1511,6 +1513,11 @@ fix the problem.</details>
       <automated_action>
         <title>SMS to IP</title>
         <details>mailto:+46769223174@pixie.se</details>
+        <delay>0</delay>
+      </automated_action>
+      <automated_action>
+        <title>SMS to TS</title>
+        <details>mailto:0707803988@pixie.se</details>
         <delay>0</delay>
       </automated_action>
       <pv name="CstatH-Vac:PT020:PrsR">
@@ -2999,6 +3006,11 @@ fix the problem.</details>
         <automated_action>
           <title>SMS CS</title>
           <details>mailto:0730393656@pixie.se</details>
+          <delay>180</delay>
+        </automated_action>
+        <automated_action>
+          <title>SMS TS</title>
+          <details>mailto:0707803988@pixie.se</details>
           <delay>180</delay>
         </automated_action>
       </pv>

@@ -1,6 +1,6 @@
 {
   "user" : "konrad",
-  "host" : "nuc-11",
+  "host" : "phoebus-srv1",
   "displays" : [ {
     "title" : "Open opi...",
     "details" : "/opt/epics/opi/bob/radprot-freia/radprot_top.bob"

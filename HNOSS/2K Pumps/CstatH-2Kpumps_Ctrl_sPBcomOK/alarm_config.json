@@ -1,6 +1,6 @@
 {
   "user" : "konrad",
-  "host" : "oldpc-02",
+  "host" : "phoebus-srv1",
   "description" : "CstatH-2Kpumps:Ctrl:sPBcomOK",
   "latching" : false,
   "annunciating" : false,

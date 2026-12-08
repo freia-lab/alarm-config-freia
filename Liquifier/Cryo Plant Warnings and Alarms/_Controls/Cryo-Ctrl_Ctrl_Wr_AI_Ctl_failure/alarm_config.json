@@ -1,6 +1,6 @@
 {
   "user" : "konrad",
-  "host" : "nuc-07",
+  "host" : "phoebus-srv1",
   "description" : "Cryo-Ctrl:Ctrl:Wr_AI_Ctl_failure",
   "latching" : false,
   "annunciating" : false

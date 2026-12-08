@@ -1,6 +1,6 @@
 {
   "user" : "konrad",
-  "host" : "phoebus-srv",
+  "host" : "phoebus-srv1",
   "description" : "Cryo-CBox:Tux:Tr080_Cb_SdHardwireTux",
   "latching" : false,
   "annunciating" : false

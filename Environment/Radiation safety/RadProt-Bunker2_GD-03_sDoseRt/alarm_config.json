@@ -1,6 +1,6 @@
 {
   "user" : "konrad",
-  "host" : "nuc-11",
+  "host" : "phoebus-srv1",
   "description" : "RadProt-Bunker2:GD-03:sDoseRt",
   "enabled" : false,
   "latching" : false,

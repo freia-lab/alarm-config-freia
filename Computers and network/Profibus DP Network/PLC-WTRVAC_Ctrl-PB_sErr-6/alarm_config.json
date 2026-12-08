@@ -1,6 +1,6 @@
 {
   "user" : "konrad",
-  "host" : "nuc-11",
+  "host" : "phoebus-srv1",
   "description" : "PLC-WTRVAC:Ctrl-PB:sErr-6",
   "latching" : false,
   "annunciating" : false

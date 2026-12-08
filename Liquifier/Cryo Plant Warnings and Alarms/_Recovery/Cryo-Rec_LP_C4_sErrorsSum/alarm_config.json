@@ -1,6 +1,6 @@
 {
-  "user" : "alarm",
-  "host" : "phoebus-srv",
+  "user" : "konrad",
+  "host" : "phoebus-srv1",
   "description" : "Cryo-Rec:LP:C4:sAlarm",
   "latching" : false,
   "delay" : 60,

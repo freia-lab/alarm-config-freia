@@ -1,6 +1,6 @@
 {
   "user" : "konrad",
-  "host" : "phoebus-srv",
+  "host" : "phoebus-srv1",
   "actions" : [ {
     "title" : "Alarm Severity PV",
     "details" : "sevrpv:Ctrl-Alarm:Cryo-Dwr",

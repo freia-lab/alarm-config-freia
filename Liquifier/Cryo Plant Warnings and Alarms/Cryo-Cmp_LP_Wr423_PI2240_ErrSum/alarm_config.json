@@ -1,6 +1,6 @@
 {
   "user" : "konrad",
-  "host" : "phoebus-srv",
+  "host" : "phoebus-srv1",
   "description" : "Cryo-Cmp:LP:Wr423_PI2240_ErrSum",
   "latching" : false,
   "annunciating" : false

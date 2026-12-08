@@ -1,6 +1,6 @@
 {
   "user" : "konrad",
-  "host" : "nuc-11",
+  "host" : "phoebus-srv1",
   "description" : "Ctrl-oldpc01:Cpu:Idle",
   "latching" : false,
   "annunciating" : false,

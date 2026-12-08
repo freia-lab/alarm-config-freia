@@ -1,6 +1,6 @@
 {
   "user" : "konrad",
-  "host" : "nuc-11",
+  "host" : "phoebus-srv1",
   "description" : "Ctrl-freiaSrv2:disk-boot_efi:dskPercent",
   "latching" : false,
   "annunciating" : false,

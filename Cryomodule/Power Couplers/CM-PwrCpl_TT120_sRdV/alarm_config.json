@@ -1,6 +1,6 @@
 {
   "user" : "konrad",
-  "host" : "nuc-07",
+  "host" : "phoebus-srv1",
   "description" : "CM-PwrCpl:TT120:sRdV",
   "enabled" : false,
   "latching" : false,

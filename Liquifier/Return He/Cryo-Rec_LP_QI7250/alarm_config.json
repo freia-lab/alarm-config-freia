@@ -1,6 +1,6 @@
 {
   "user" : "konrad",
-  "host" : "nuc-11",
+  "host" : "phoebus-srv1",
   "description" : "He impurity - return from House 7",
   "latching" : false,
   "annunciating" : false,

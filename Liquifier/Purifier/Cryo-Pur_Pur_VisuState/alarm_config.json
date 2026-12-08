@@ -1,6 +1,6 @@
 {
   "user" : "konrad",
-  "host" : "oldpc-02",
+  "host" : "phoebus-srv1",
   "description" : "Cryo-Pur:Pur:VisuState",
   "latching" : false,
   "annunciating" : false

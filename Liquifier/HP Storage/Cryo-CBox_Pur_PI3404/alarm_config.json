@@ -1,6 +1,6 @@
 {
   "user" : "konrad",
-  "host" : "nuc-11",
+  "host" : "phoebus-srv1",
   "description" : "Cryo-CBox:Pur:PI3404",
   "latching" : false
 }

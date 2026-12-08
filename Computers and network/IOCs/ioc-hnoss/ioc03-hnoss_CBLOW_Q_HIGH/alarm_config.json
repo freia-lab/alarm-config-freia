@@ -1,6 +1,6 @@
 {
   "user" : "konrad",
-  "host" : "nuc-11",
+  "host" : "phoebus-srv1",
   "description" : "ioc03-hnoss:CBLOW_Q_HIGH",
   "latching" : false,
   "guidance" : [ {

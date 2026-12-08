@@ -1,6 +1,6 @@
 {
-  "user" : "theo",
-  "host" : "oldpc-02",
+  "user" : "konrad",
+  "host" : "phoebus-srv1",
   "description" : "LP Compressor warning",
   "latching" : false,
   "annunciating" : false,

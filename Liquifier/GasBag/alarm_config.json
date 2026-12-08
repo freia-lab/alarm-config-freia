@@ -1,6 +1,6 @@
 {
-  "user" : "theo",
-  "host" : "oldpc-02",
+  "user" : "konrad",
+  "host" : "phoebus-srv1",
   "actions" : [ {
     "title" : "SMS_to_KG",
     "details" : "mailto:0701679193@pixie.se",

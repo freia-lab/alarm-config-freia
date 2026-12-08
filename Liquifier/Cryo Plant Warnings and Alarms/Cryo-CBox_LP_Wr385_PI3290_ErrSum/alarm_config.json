@@ -1,6 +1,6 @@
 {
   "user" : "konrad",
-  "host" : "phoebus-srv",
+  "host" : "phoebus-srv1",
   "description" : "Cryo-CBox:LP:Wr385_PI3290_ErrSum",
   "latching" : false,
   "annunciating" : false

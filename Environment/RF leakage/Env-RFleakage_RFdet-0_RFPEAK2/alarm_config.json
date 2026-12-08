@@ -1,6 +1,6 @@
 {
   "user" : "konrad",
-  "host" : "nuc-11",
+  "host" : "phoebus-srv1",
   "description" : "Env-RFleakage:RFdet-0:RFPEAK2",
   "enabled" : false,
   "latching" : false,

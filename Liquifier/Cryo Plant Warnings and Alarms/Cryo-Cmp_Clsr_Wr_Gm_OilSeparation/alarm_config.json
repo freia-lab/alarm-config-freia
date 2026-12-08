@@ -1,6 +1,6 @@
 {
   "user" : "konrad",
-  "host" : "phoebus-srv",
+  "host" : "phoebus-srv1",
   "description" : "Cryo-Cmp:Clsr:Wr_Gm_OilSeparation",
   "latching" : false,
   "annunciating" : false

@@ -1,6 +1,6 @@
 {
   "user" : "konrad",
-  "host" : "phoebus-srv",
+  "host" : "phoebus-srv1",
   "description" : "Cryo-VacSyS:VacSys:Wr_VcmCb_PrOverRange",
   "latching" : false,
   "annunciating" : false

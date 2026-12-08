@@ -1,6 +1,6 @@
 {
   "user" : "konrad",
-  "host" : "phoebus-srv",
+  "host" : "phoebus-srv1",
   "description" : "Cryo-CBox:CBox:Tr035_Cb_SdOpenFuse",
   "latching" : false,
   "annunciating" : false

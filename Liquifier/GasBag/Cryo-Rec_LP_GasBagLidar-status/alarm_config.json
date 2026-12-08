@@ -1,6 +1,6 @@
 {
   "user" : "konrad",
-  "host" : "nuc-07",
+  "host" : "phoebus-srv1",
   "description" : "Cryo-Rec:LP:GasBagLidar-status",
   "latching" : false,
   "actions" : [ {

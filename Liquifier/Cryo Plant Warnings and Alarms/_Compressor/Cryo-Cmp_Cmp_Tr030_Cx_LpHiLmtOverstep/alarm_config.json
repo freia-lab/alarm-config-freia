@@ -1,6 +1,6 @@
 {
   "user" : "konrad",
-  "host" : "phoebus-srv",
+  "host" : "phoebus-srv1",
   "description" : "Cryo-Cmp:Cmp:Tr030_Cx_LpHiLmtOverstep",
   "latching" : false,
   "annunciating" : false
