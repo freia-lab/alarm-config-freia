@@ -441,12 +441,6 @@ Consult the opi for the cable path.</details>
           <latching>false</latching>
           <annunciating>false</annunciating>
         </pv>
-        <pv name="Ctrl-arcApl2:disk-boot:dskPercent">
-          <description>Ctrl-arcApl2:disk-boot:dskPercent</description>
-          <enabled>false</enabled>
-          <latching>false</latching>
-          <annunciating>false</annunciating>
-        </pv>
         <pv name="Ctrl-arcApl2:disk-root:dskPercent">
           <description>Ctrl-arcApl2:disk-root:dskPercent</description>
           <enabled>false</enabled>
