@@ -1,8 +1,0 @@
-{
-  "user" : "konrad",
-  "host" : "phoebus-srv1",
-  "description" : "Ctrl-arcApl2:disk-boot:dskPercent",
-  "enabled" : false,
-  "latching" : false,
-  "annunciating" : false
-}
