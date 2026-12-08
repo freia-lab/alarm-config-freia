@@ -3,5 +3,6 @@
   "host" : "nuc-11",
   "description" : "Ctrl-arcApl2:mgmt-Heap:UsedPerc",
   "latching" : false,
-  "annunciating" : false
+  "annunciating" : false,
+  "delay" : 120
 }

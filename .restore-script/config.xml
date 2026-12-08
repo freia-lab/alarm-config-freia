@@ -470,6 +470,7 @@ Consult the opi for the cable path.</details>
           <enabled>true</enabled>
           <latching>false</latching>
           <annunciating>false</annunciating>
+          <delay>120</delay>
         </pv>
         <pv name="Ctrl-arcApl2:retrieval-Heap:UsedPerc">
           <description>Ctrl-arcApl2:retrieval-Heap:UsedPerc</description>
