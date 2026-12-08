@@ -1,8 +1,5 @@
 {
   "user" : "konrad",
   "host" : "nuc-11",
-  "description" : "Ctrl-nuc07:Cpu:Idle",
-  "latching" : false,
-  "annunciating" : false,
-  "delay" : 3600
+  "delete" : "Deleting"
 }
