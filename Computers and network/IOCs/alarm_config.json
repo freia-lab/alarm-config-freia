@@ -1,6 +1,6 @@
 {
   "user" : "konrad",
-  "host" : "phoebus-srv1",
+  "host" : "nuc-11",
   "actions" : [ {
     "title" : "Send email",
     "details" : "mailto:konrad.gajewski@physics.uu.se",
