@@ -219,7 +219,7 @@
           <description>Ctrl-freiaCons2:Cpu:Idle</description>
           <enabled>true</enabled>
           <latching>false</latching>
-          <annunciating>true</annunciating>
+          <annunciating>false</annunciating>
         </pv>
         <pv name="Ctrl-freiaCons2:Memory:AvailSwap">
           <description>Ctrl-freiaCons2:Memory:AvailSwap</description>

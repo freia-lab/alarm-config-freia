@@ -1,6 +1,7 @@
 {
   "user" : "konrad",
-  "host" : "phoebus-srv1",
+  "host" : "nuc-11",
   "description" : "Ctrl-freiaCons2:Cpu:Idle",
-  "latching" : false
+  "latching" : false,
+  "annunciating" : false
 }
