@@ -225,7 +225,7 @@
           <description>Ctrl-freiaCons2:Memory:AvailSwap</description>
           <enabled>true</enabled>
           <latching>false</latching>
-          <annunciating>true</annunciating>
+          <annunciating>false</annunciating>
           <delay>900</delay>
         </pv>
         <pv name="Ctrl-freiaCons2:disk-boot:dskPercent">

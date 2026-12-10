@@ -1,7 +1,8 @@
 {
   "user" : "konrad",
-  "host" : "phoebus-srv1",
+  "host" : "nuc-11",
   "description" : "Ctrl-freiaCons2:Memory:AvailSwap",
   "latching" : false,
+  "annunciating" : false,
   "delay" : 900
 }
