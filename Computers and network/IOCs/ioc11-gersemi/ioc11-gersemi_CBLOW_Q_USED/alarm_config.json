@@ -1,13 +1,8 @@
 {
   "user" : "konrad",
-  "host" : "phoebus-srv1",
+  "host" : "nuc-11",
   "description" : "ioc11-gersemi:CBLOW_Q_USED",
   "latching" : false,
   "annunciating" : false,
-  "delay" : 60,
-  "actions" : [ {
-    "title" : "SMS_KG",
-    "details" : "mailto:0701679193@pixie.se",
-    "delay" : 0
-  } ]
+  "delay" : 60
 }
