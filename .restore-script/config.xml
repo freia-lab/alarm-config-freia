@@ -897,6 +897,8 @@ Update the time for the next reminder - press  "Register service" button in serv
           <delay>60</delay>
         </pv>
       </component>
+      <component name="phoebus-srv1 (ChannelFinder, Phoebus services, VM)">
+      </component>
       <component name="ubuntu-srv1 (VM)">
         <pv name="Ctrl-ubuntuSrv1:Cpu:Idle">
           <description>Ctrl-ubuntuSrv1:Cpu:Idle</description>
