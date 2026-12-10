@@ -523,7 +523,7 @@ Consult the opi for the cable path.</details>
         </pv>
         <pv name="Ctrl-arcApl1:mgmt-Heap:UsedPerc">
           <description>Ctrl-arcApl1:mgmt-Heap:UsedPerc</description>
-          <enabled>true</enabled>
+          <enabled>false</enabled>
           <latching>false</latching>
           <annunciating>false</annunciating>
           <delay>120</delay>
